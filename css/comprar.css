@@ -1,0 +1,137 @@
+.form-section-comprar {
+  padding: 60px 20px;
+  background: #f4f6f9;
+  text-align: center;
+}
+
+/* CONTENEDOR */
+.formulario-comprar {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* TÍTULO */
+.formulario-comprar h2 {
+  margin-bottom: 10px;
+}
+
+/* DESCRIPCIÓN */
+.formulario-comprar p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* SUBTÍTULOS */
+.formulario-comprar h3 {
+  margin-top: 25px;
+  color: #0a1f44;
+  margin-bottom: 10px;
+}
+
+/* CAMPOS */
+.formulario-comprar input,
+.formulario-comprar select,
+.formulario-comprar textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  width: 90%;
+  margin-bottom: 10px;
+}
+
+/* TEXTAREA */
+.formulario-comprar textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* LABEL */
+.formulario-comprar label {
+  font-size: 14px;
+  text-align: left;
+  color: #444;
+}
+
+/* AGRUPACIÓN */
+.grupo {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.grupo input {
+  flex: 1;
+  min-width: 150px;
+}
+
+/* CHECKBOX */
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+/* BOTÓN */
+.formulario-comprar button {
+  margin-top: 15px;
+}
+
+#previewPermuta {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 60px);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+#previewPermuta img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+#previewPermuta {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 70px);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* contenedor de cada imagen */
+.preview-item {
+  position: relative;
+  width: 70px;
+  height: 70px;
+}
+
+/* imagen */
+.preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* botón eliminar */
+.preview-item button {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 12px;
+  cursor: pointer;
+}

@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f9;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #0a1f44;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  color: white;
+
+  background:
+    linear-gradient(to right, rgba(10,31,68,0.85), rgba(10,31,68,0.85)),
+    url('../assets/images/fondo2.png');
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h2 {
+  font-size: 38px;
+  color: white;
+}
+
+.hero p {
+  color: #e0e0e0;
+}
+
+/* BOTONES */
+.btn {
+  padding: 15px 25px;
+  margin: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.primary {
+  background: #0a1f44;
+  color: white;
+}
+
+.secondary {
+  background: white;
+  border: 2px solid #0a1f44;
+  color: #0a1f44;
+}
+
+/* BENEFICIOS */
+.beneficios {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 10px;
+  background: #31bb63;
+  color: white;
+  font-size: 40px;
+  padding: 10px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.redes {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.redes a {
+  margin: 0 10px;
+  font-size: 30px;
+  color: #0a1f44;
+  transition: 0.3s;
+}
+
+/* EFECTOS HOVER */
+.redes a:hover {
+  transform: scale(1.2);
+}
+
+/* COLORES POR MARCA */
+.redes a:nth-child(1):hover {
+  color: #1877F2; /* Facebook */
+}
+
+.redes a:nth-child(2):hover {
+  color: #E1306C; /* Instagram */
+}
+
+.redes a:nth-child(3):hover {
+  color: #25D366; /* WhatsApp */
+}
+

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Comprar o Permutar</title>
+
+  <!-- CSS GLOBAL -->
+  <link rel="stylesheet" href="../css/styles.css">
+
+  <!-- CSS SOLO DE COMPRA -->
+  <link rel="stylesheet" href="../css/comprar.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <h1>Acero Permutas & Ventas</h1>
+</nav>
+
+<section class="form-section-comprar">
+
+  <div class="formulario-comprar">
+
+    <h2>Encuentra tu inmueble ideal</h2>
+    <p>Cuéntanos qué buscas y nosotros encontramos la mejor opción para ti.</p>
+
+    <form id="formComprar">
+
+      <!-- DATOS -->
+      <h3>Datos personales</h3>
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="tel" placeholder="Teléfono" pattern="[0-9]{7,15}" required>
+        <input type="email" placeholder="Correo electrónico" required>
+
+      <!-- NEGOCIO -->
+      <h3>Tipo de negocio</h3>
+      <select required>
+        <option value="">¿Qué deseas hacer?</option>
+        <option>Comprar</option>
+        <option>Permutar</option>
+      </select>
+
+      <!-- PRESUPUESTO -->
+      <h3>Presupuesto</h3>
+      <input type="number" id="presupuestoMin" placeholder="Presupuesto mínimo (COP)" required>
+      <input type="number" id="presupuestoMax" placeholder="Presupuesto máximo (COP)" required>
+
+      <!-- TIPO -->
+      <h3>Tipo de inmueble</h3>
+      <select required>
+        <option value="">Selecciona una opción</option>
+        <option>Casa</option>
+        <option>Apartamento</option>
+        <option>Lote</option>
+        <option>Finca</option>
+        <option>Local comercial</option>
+      </select>
+
+      <!-- UBICACIÓN -->
+      <h3>Ubicación deseada</h3>
+      <input type="text" placeholder="Ciudad o zona  Ejemplo: Bogota D.C, Cundinamarca, Colombia " required>
+
+      <!-- CARACTERÍSTICAS -->
+      <h3>Características</h3>
+      <div class="grupo">
+        <input type="number" placeholder="Habitaciones">
+        <input type="number" placeholder="Baños">
+        <input type="number" placeholder="Área mínima (m²)">
+      </div>
+
+      <!-- FORMA DE PAGO -->
+      <h3>Forma de pago</h3>
+      <select required>
+        <option value="">Selecciona una opción</option>
+        <option>Contado</option>
+        <option>Crédito</option>
+        <option>Mixto</option>
+      </select>
+
+      <!-- PERMUTA -->
+      <h3>Si deseas permutar</h3>
+      <textarea placeholder="Describe el inmueble que ofreces"></textarea>
+
+      <h3>Imágenes del inmueble (opcional)</h3>
+      <label>Adjunta fotos si deseas permutar</label>
+      <input type="file" id="imagenesPermuta" multiple accept="image/*">
+      <div id="previewPermuta"></div>
+
+      <!-- URGENCIA -->
+      <h3>Urgencia</h3>
+      <select required>
+        <option value="">¿En cuánto tiempo deseas comprar?</option>
+        <option>Inmediato</option>
+        <option>1 a 3 meses</option>
+        <option>3 a 6 meses</option>
+        <option>Solo explorando</option>
+      </select>
+
+      <!-- BOTÓN -->
+      <button type="submit" class="btn primary">Buscar inmueble</button>
+
+    </form>
+
+  </div>
+
+</section>
+
+<script src="../js/comprador.js"></script>
+
+</body>
+</html>

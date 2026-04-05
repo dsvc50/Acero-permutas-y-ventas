@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vender o Permutar</title>
+
+  <!-- ESTILOS -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/vender.css">
+
+  <!-- LEAFLET CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h1>Acero Permutas & Ventas</h1>
+</nav>
+
+<!-- FORMULARIO -->
+<section class="form-section-vender">
+
+  <h2>Publica tu inmueble</h2>
+  <p>Completa la información para encontrar el mejor negocio para ti.</p>
+
+  <!-- 🔥 IMPORTANTE: ID AGREGADO -->
+  <form id="formVender" class="formulario-vender">
+
+    <!-- DATOS PERSONALES -->
+    <h3>Datos de contacto</h3>
+    <input type="text" placeholder="Nombre completo" required>
+    <input type="tel" placeholder="Teléfono" pattern="[0-9]{7,15}" required>
+    <input type="email" placeholder="Correo electrónico" required>
+
+    <!-- UBICACIÓN -->
+    <h3>Ubicación del inmueble</h3>
+    <input type="text" placeholder="Ciudad" required>
+    <input type="text" placeholder="Dirección exacta" required>
+
+    <!-- MAPA -->
+    <h3>Ubicación en el mapa</h3>
+    <p>Haz clic en el mapa para marcar la ubicación exacta</p>
+    <div id="map"></div>
+    <input type="text" id="ubicacion" placeholder="Ubicación seleccionada" readonly>
+
+    <!-- INFORMACIÓN -->
+    <h3>Información del inmueble</h3>
+
+    <select required>
+      <option value="">Tipo de inmueble</option>
+      <option>Casa</option>
+      <option>Apartamento</option>
+      <option>Lote</option>
+      <option>Finca</option>
+      <option>Local</option>
+    </select>
+
+    <input type="number" placeholder="Área del predio (m²)" required>
+    <input type="number" placeholder="Precio estimado" required>
+
+    <textarea placeholder="Descripción (habitaciones, baños, estado, etc.)"></textarea>
+
+    <!-- IMÁGENES -->
+    <h3>Fotos del inmueble</h3>
+    <label>Sube imágenes del predio</label>
+    <input type="file" id="imagenes" multiple accept="image/*">
+    <div id="preview"></div>
+
+    <!-- ESTADO LEGAL -->
+    <h3>Estado legal</h3>
+
+    <label>¿Cuenta con escritura?</label>
+    <select required>
+      <option value="">Seleccionar</option>
+      <option>Sí</option>
+      <option>No</option>
+    </select>
+
+    <label>Tipo de documento del predio</label>
+    <select required>
+      <option value="">Seleccionar</option>
+      <option>Escritura pública</option>
+      <option>Promesa de compraventa</option>
+      <option>Posesión</option>
+      <option>Otro</option>
+    </select>
+
+    <label>¿Tiene embargos o problemas legales?</label>
+    <select required>
+      <option value="">Seleccionar</option>
+      <option>No</option>
+      <option>Sí</option>
+    </select>
+
+    <label>Tipo de propiedad</label>
+    <select required>
+      <option value="">Seleccionar</option>
+      <option>Único dueño</option>
+      <option>Herencia</option>
+      <option>Varios propietarios</option>
+    </select>
+
+    <!-- NEGOCIO -->
+    <h3>Tipo de negocio</h3>
+    <select required>
+      <option value="">Seleccionar</option>
+      <option>Venta</option>
+      <option>Permuta</option>
+      <option>Ambos</option>
+    </select>
+
+    <!-- BOTÓN -->
+    <button type="submit" class="btn primary">
+      Enviar información
+    </button>
+
+  </form>
+
+</section>
+
+<!-- LIBRERÍA LEAFLET -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<!-- 🔥 TU SCRIPT -->
+<script src="../js/vendedor.js"></script>
+
+</body>
+</html>
